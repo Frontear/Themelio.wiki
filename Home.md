@@ -8,7 +8,7 @@ This is probably a question that is in most of, if not all peoples minds at the 
 
 ## Modifications
 
-Since the standard is so strict, it's obvious that navigating it at first might pose a challenge, however it really isn't that dangerous at all. The only three properties that are dangerous to change without understanding what they do are `mod_author`, `mod_group` and `mod_name` from your `gradle.properties` file. These two properties fundamentally require a full refactor of your files and even some folders in order to function. Do not fear, these are super quick fixes, and can be done in moments through your IDE.
+Since the standard is so strict, it's obvious that navigating it at first might pose a challenge, however it really isn't that dangerous at all. The only three properties that are dangerous to change without understanding what they do are `mod_author`, `mod_group` and `mod_name` from your `gradle.properties` file. These three properties fundamentally require a full refactor of your files and even some folders in order to function. Do not fear, these are super quick fixes, and can be done in moments through your IDE.
 
 `mod_author` will change the author within your `src/main/resources/fabric.mod.json`, as well as the URLs for your contact information. Be wary of how you choose to change these. Technically this is **NOT** a breaking change, but it leaves possibly incorrect or invalid information in the file, so it warrants a disclaimer here.
 
