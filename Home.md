@@ -1,4 +1,4 @@
-Welcome to the Themelio documentation. This will aim at introducing you to the ideas behind Themelio, as well as how to write safe and effective code with this project.
+Welcome to the Themelio documentation. This aims to introduce you to the ideas behind Themelio, as well as how to write safe and effective code with this setup.
 
 As you might already see, Themelio makes some very large assumptions about your environment. Quite possibly the easiest example of this is going to be your `src/main/resources/fabric.mod.json`. This files depends on quite a large amount of properties which are given through the `processResources` task from the `build.gradle`. Not being able to follow this convention will lead to frustration, so it's much easier to understand where and why these conventions exist, as well as how to work with them.
 
